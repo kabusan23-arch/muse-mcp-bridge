@@ -1,0 +1,8 @@
+{
+  "name": "muse-mcp-bridge",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  // No database_id: wrangler creates the D1 database on first deploy and keeps it linked.
+  "d1_databases": [{ "binding": "DB", "database_name": "muse-mcp-bridge","database_id": "44108a81-552b-4989-8d49-5ed2d8419525" }],
+  "vars": { "LEASE_SECONDS": "600" }
+}
